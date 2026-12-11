@@ -1,0 +1,15 @@
+<?xml version="1.0" standalone="yes"?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>Jotkins</title>
+        <item>
+            <title>1.0</title>
+            <pubDate>Wed, 09 Dec 2026 07:57:25 -0500</pubDate>
+            <sparkle:version>2</sparkle:version>
+            <sparkle:shortVersionString>1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <enclosure url="https://github.com/GioRun/jotkins-releases/releases/download/v1.0/Jotkins-1.0.zip" length="4501197" type="application/octet-stream" sparkle:edSignature="H1ql+cOMBa/+247MhC18OdlNMZwyfXwCGonikq8ua6p1A0w5q6d8s8//67gn47wCIgtGR5qCOpNlimB7PP3/Bg=="/>
+        </item>
+    </channel>
+</rss>
