@@ -9,7 +9,7 @@ This is an early test version.
 - macOS 15 or later
 
 ## Download
-[Jotkins-1.0.zip](https://github.com/GioRun/jotkins-releases/releases/latest/download/Jotkins-1.0.zip)
+[Jotkins-1.1.zip](https://github.com/GioRun/jotkins-releases/releases/download/v1.1/Jotkins-1.1.zip)
 
 ## Install
 1. Open the downloaded zip. It unpacks into Jotkins.
