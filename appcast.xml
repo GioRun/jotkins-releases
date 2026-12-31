@@ -3,6 +3,15 @@
     <channel>
         <title>Jotkins</title>
         <item>
+            <title>1.5.25</title>
+            <pubDate>Thu, 31 Dec 2026 02:04:32 -0500</pubDate>
+            <sparkle:version>61</sparkle:version>
+            <sparkle:shortVersionString>1.5.25</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <enclosure url="https://github.com/GioRun/jotkins-releases/releases/download/v1.5.25/Jotkins-1.5.25.zip" length="6640676" type="application/octet-stream" sparkle:edSignature="yiQRlNR0FmgDb+GLBxtDVyu5+Tycze3EEDSboxDAwwk78PZW75jS/wPQErn4SUfAJzJEgxg1vHuEP3YWQPijDw=="/>
+        </item>
+        <item>
             <title>1.5.20</title>
             <pubDate>Sun, 27 Dec 2026 15:52:20 -0500</pubDate>
             <sparkle:version>56</sparkle:version>
@@ -19,15 +28,6 @@
             <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
             <enclosure url="https://github.com/GioRun/jotkins-releases/releases/download/v1.5.9/Jotkins-1.5.9.zip" length="5326934" type="application/octet-stream" sparkle:edSignature="+wk6Vs+rYJmDOf7+XTgBQCH+PbQgeldnCa5o/yYEesRq5gVcTjPgDcY8BH5WYh210YubaA3O6gRVqEosygGUCg=="/>
-        </item>
-        <item>
-            <title>1.5.3</title>
-            <pubDate>Sat, 19 Dec 2026 21:24:20 -0500</pubDate>
-            <sparkle:version>37</sparkle:version>
-            <sparkle:shortVersionString>1.5.3</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <enclosure url="https://github.com/GioRun/jotkins-releases/releases/download/v1.5.3/Jotkins-1.5.3.zip" length="5012888" type="application/octet-stream" sparkle:edSignature="C1/ffbx5FBqyvEGMuCd47ctsRQMsL/cX48QhXEJs0NDytlqulJDVOLpB2gvUZQ1SiMkhbPPyJMnGh0dEFkDBCw=="/>
         </item>
     </channel>
 </rss>
